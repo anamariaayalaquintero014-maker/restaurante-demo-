@@ -77,7 +77,7 @@ function switchView(viewName) {
     ventas: ['Ventas y facturación', 'Pedidos pagados y análisis de rendimiento.'],
     catalogo: ['Catálogo del restaurante', 'Menú operativo para el flujo de pedidos.']
   };
-  const [title, subtitle] = titles[viewName] || ['Sistema DemoPOS Pro', 'Panel de administración'];
+  const [title, subtitle] = titles[viewName] || ['Sabor Digital', 'Panel de administración del restaurante'];
   document.getElementById('viewTitle').textContent = title;
   document.getElementById('viewSubtitle').textContent = subtitle;
   document.getElementById('sidebar').classList.remove('open');

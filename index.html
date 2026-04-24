@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DemoPOS Pro</title>
+  <title>Sabor Digital | POS para restaurantes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,21 +13,12 @@
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
       <div class="brand">
-        <div class="brand-logo">G</div>
+        <div class="brand-logo">S</div>
         <div>
-          <h1>DemoPOS Pro</h1>
-          <p>Restaurante • Demo funcional</p>
+          <h1>Sabor Digital</h1>
+          <p>Ambiente gastronómico y gestión inteligente</p>
         </div>
       </div>
-
-      <nav class="nav">
-        <button class="nav-link active" data-view="dashboard">Resumen</button>
-        <button class="nav-link" data-view="mesas">Mesas</button>
-        <button class="nav-link" data-view="cocina">Cocina</button>
-        <button class="nav-link" data-view="compras">Compras</button>
-        <button class="nav-link" data-view="ventas">Ventas</button>
-        <button class="nav-link" data-view="catalogo">Catálogo</button>
-      </nav>
 
       <div class="sidebar-footer">
         <div class="user-card">
@@ -44,10 +35,23 @@
     <main class="main-content">
       <header class="topbar">
         <button class="icon-btn" id="toggleSidebar" aria-label="Abrir menú">☰</button>
-        <div>
-          <h2 id="viewTitle">Resumen del negocio</h2>
-          <p id="viewSubtitle">Control general del restaurante en tiempo real.</p>
+        <div class="topbar-brand">
+          <div class="brand-logo">S</div>
+          <div>
+            <span class="eyebrow">Sabor Digital</span>
+            <h1>Gestión gastronómica</h1>
+          </div>
         </div>
+
+        <nav class="topbar-nav" aria-label="Navegación principal">
+          <button class="nav-link active" data-view="dashboard">Resumen</button>
+          <button class="nav-link" data-view="mesas">Mesas</button>
+          <button class="nav-link" data-view="cocina">Cocina</button>
+          <button class="nav-link" data-view="compras">Compras</button>
+          <button class="nav-link" data-view="ventas">Ventas</button>
+          <button class="nav-link" data-view="catalogo">Catálogo</button>
+        </nav>
+
         <div class="topbar-actions">
           <span class="badge badge-success" id="sessionBadge">Sistema local listo</span>
         </div>
